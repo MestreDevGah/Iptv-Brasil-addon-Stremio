@@ -1,0 +1,13 @@
+{
+  "name": "stremio-iptv-brasil",
+  "version": "1.0.0",
+  "description": "Addon Stremio para canais IPTV brasileiros",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {},
+  "keywords": ["stremio", "iptv", "brazil", "tv", "addon"],
+  "author": "Presságio",
+  "license": "MIT"
+}

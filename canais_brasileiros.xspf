@@ -1666,7 +1666,7 @@
 			</extension>
 		</track>
     <track>
-			<location>http://45.177.114.115/RECORD_NEWS/index.m3u8</location>
+			<location>http://170.83.16.50/RECORD_NEWS/index.m3u8</location>
 			<title>Record News (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>7987</vlc:id>
@@ -1915,7 +1915,7 @@
 			</extension>
 		</track>
     <track>
-			<location>http://45.177.114.115/SONY_MOVIES/index.m3u8</location>
+			<location>http://170.83.16.50/SONY_MOVIES/index.m3u8</location>
 			<title>Sony Movies (Brazil) (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>8877</vlc:id>
@@ -2257,7 +2257,7 @@
 			</extension>
 		</track>
     <track>
-			<location>http://45.177.114.115/TV_BRASIL/index.m3u8</location>
+			<location>https://tvbrasil-stream.ebc.com.br/index.m3u8</location>
 			<title>TV Brasil (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>10252</vlc:id>
@@ -2457,38 +2457,6 @@
 			<title>Zona Play TV (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>11531</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>https://ythls.armelin.one/channel/UCZiYbVptd3PVPf4f6eR6UaQ.m3u8</location>
-			<title>CazéTV 1</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>11532</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/Caze_TV.m3u8</location>
-			<title>CazéTV 2</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>11533</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>https://cr7v.short.gy/ManoTV/CazeTV/video.m3u8</location>
-			<title>CazéTV 3</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>11534</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>https://iptv-org.github.io/channels/br/geTV.m3u8</location>
-			<title>GeTV</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>11535</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>

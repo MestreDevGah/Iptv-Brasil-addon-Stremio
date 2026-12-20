@@ -118,7 +118,8 @@ Ou faça manualmente:
 1. Conecte este repositório no Render.com
 2. Build Command: `npm install`
 3. Start Command: `node index.js`
-4. Use a URL gerada (`https://seu-addon.onrender.com/manifest.json`) no Stremio.
+4. Use a URL gerada no Stremio: 
+   `https://seu-addon.onrender.com/manifest.json`
 
 ### Método 3: Usando o arquivo XSPF diretamente
 

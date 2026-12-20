@@ -5,16 +5,20 @@ const url = require('url');
 
 // Simple XML parser for XSPF
 function parseXSPF(xmlContent) {
+    // Remove prefixos de namespace (ex: <ns0:track> -> <track>, </ns0:track> -> </track>)
+    const cleanXml = xmlContent
+        .replace(/<\/(\w+):/g, '</')
+        .replace(/<(\w+):/g, '<');
     const tracks = [];
     const trackRegex = /<track>([\s\S]*?)<\/track>/g;
     let match;
-    
-    while ((match = trackRegex.exec(xmlContent)) !== null) {
+
+    while ((match = trackRegex.exec(cleanXml)) !== null) {
         const trackXml = match[1];
-        
+
         const locationMatch = trackXml.match(/<location>(.*?)<\/location>/);
         const titleMatch = trackXml.match(/<title>(.*?)<\/title>/);
-        const idMatch = trackXml.match(/<vlc:id>(.*?)<\/vlc:id>/);
+        const idMatch = trackXml.match(/<id>(.*?)<\/id>/);
         
         if (locationMatch && titleMatch) {
             tracks.push({

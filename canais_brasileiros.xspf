@@ -27,14 +27,6 @@
 			</extension>
 		</track>
     <track>
-			<location>http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8</location>
-			<title>AgroBrasil TV (720p) [Not 24/7]</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>435</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8</location>
 			<title>Alcance FM PLAY TV</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -71,30 +63,6 @@
 			<title>AXN (Brazil) (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>996</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://188.115.15.121:8000/play/a02z</location>
-			<title>AXN (Portugal) (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>997</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://103.165.207.108:8000/play/a00n/index.m3u8</location>
-			<title>AXN Asia Indonesia (720p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>998</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://125.227.210.55:4050/VideoInput/play.ts</location>
-			<title>AXN Asia Taiwan (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>999</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -247,14 +215,6 @@
 			</extension>
 		</track>
     <track>
-			<location>http://193.33.39.108:9009/play/a024</location>
-			<title>Cinemax 2 Central Europe</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>2304</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>https://tinyurl.com/44efw2rx</location>
 			<title>Cinemax Asia (720p) [Geo-blocked]</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -263,26 +223,10 @@
 			</extension>
 		</track>
     <track>
-			<location>http://125.227.210.55:1001/VideoInput/play.ts</location>
-			<title>Cinemax Asia Taiwan (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>2309</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>http://antm.dynu.net:14285/rtp/232.84.1.20:8094</location>
 			<title>Cinemax Asia Vietnam (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>2310</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://193.33.39.108:9023/play/a01b</location>
-			<title>Cinemax Central Europe</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>2311</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -337,34 +281,10 @@
 			</extension>
 		</track>
     <track>
-			<location>http://125.210.152.18:9090/live/FXZL_750.m3u8</location>
-			<title>CND Film Discovery Channel (576p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>2446</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8</location>
-			<title>CNN Brasil (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>2454</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8</location>
 			<title>COM Brasil (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>2490</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://143.14.134.107/167/index.m3u8</location>
-			<title>Combate (720p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>2491</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -397,14 +317,6 @@
 			<title>CromTV (1080p) [Not 24/7]</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>2602</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://125.227.210.55:1004/VideoInput/play.ts</location>
-			<title>Discovery Asia Taiwan (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>2890</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -677,22 +589,6 @@
 			</extension>
 		</track>
     <track>
-			<location>https://tvsen7.aynascope.net/foxsports2/index.m3u8</location>
-			<title>Fox Sports 2 (720p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>3733</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://138.59.227.20:8000/play/a085/index.m3u8</location>
-			<title>Fox Sports (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>3734</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8</location>
 			<title>Fox Sports HD</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -773,14 +669,6 @@
 			</extension>
 		</track>
     <track>
-			<location>http://45.235.0.78/Gloob/playlist.m3u8</location>
-			<title>Gloob (576p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>3931</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8</location>
 			<title>Gloob Web [Not 24/7]</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -793,14 +681,6 @@
 			<title>GMTV (1080p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>3939</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://170.82.202.31/GNT/index.m3u8</location>
-			<title>GNT (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>3943</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -829,14 +709,6 @@
 			</extension>
 		</track>
     <track>
-			<location>http://125.227.210.55:1003/VideoInput/play.ts</location>
-			<title>HBO Asia Taiwan (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>4142</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>http://45.171.64.30:6060/play/a00k/index.m3u8</location>
 			<title>HBO Family Latin America (1080p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -851,14 +723,6 @@
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>4144</vlc:id>
 				<vlc:option>http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36</vlc:option>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://tvsen7.aynascope.net/hbo2/index.m3u8</location>
-			<title>HBO Hits (720p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>4145</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -927,22 +791,6 @@
 			<title>History 2 Latin America (1080p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>4219</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://45.177.114.114/HISTORY_2/index.m3u8</location>
-			<title>History 2 Latin America Brazil (720p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>4220</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://45.177.114.114/HISTORY/index.m3u8</location>
-			<title>History (Brazil) (720p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>4222</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -1133,14 +981,6 @@
 			</extension>
 		</track>
     <track>
-			<location>https://altair.hostingnica.net/hls/mtv_stream/index.m3u8</location>
-			<title>MTV Chontales (720p) [Not 24/7]</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>5935</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8</location>
 			<title>MTV Classic BR (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -1265,16 +1105,6 @@
 			<title>MTV Ex On The Beach NO</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>5951</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://85.14.32.26:8800/udp/239.100.10.67:5000</location>
-			<title>MTV Global</title>
-			<creator> like Gecko) Chrome/149.0.0.0 Safari/537.3&quot; group-title=&quot;Entertainment&quot;</creator>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>5954</vlc:id>
-				<vlc:option>http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3</vlc:option>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -1578,14 +1408,6 @@
 			</extension>
 		</track>
     <track>
-			<location>http://45.177.114.115/PLAY_TV/index.m3u8</location>
-			<title>Play TV (Brazil) (720p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>7057</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8</location>
 			<title>Play TV (Cameroon) (720p) [Not 24/7]</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -1794,14 +1616,6 @@
 			</extension>
 		</track>
     <track>
-			<location>https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8</location>
-			<title>SBT Kids (1080p) [Geo-blocked]</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>8537</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8</location>
 			<title>SBT Nacional (1080p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -1855,14 +1669,6 @@
 			<title>Sony Aath (1080p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>8868</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8</location>
-			<title>Sony Canal Novelas</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>8869</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -2043,14 +1849,6 @@
 			</extension>
 		</track>
     <track>
-			<location>https://bozztv.com/uni10rtmp/ssstv1-cdn/smil:ssstv1web.smil/playlist.m3u8</location>
-			<title>SUMtv English (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>9171</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8</location>
 			<title>Tastemade Brasil (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -2115,14 +1913,6 @@
 			</extension>
 		</track>
     <track>
-			<location>https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529</location>
-			<title>TikTok Radio Brasil (1080p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>9831</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8</location>
 			<title>Times Brasil (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -2153,14 +1943,6 @@
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>9900</vlc:id>
 				<vlc:option>http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36</vlc:option>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>https://restreamer1.tnt.ba/hls/tntkids.m3u8</location>
-			<title>TNT Kids TV (288p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>9901</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -2297,14 +2079,6 @@
 			</extension>
 		</track>
     <track>
-			<location>https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8</location>
-			<title>TV Camara Salvador (288p) [Not 24/7]</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>10271</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>http://79.127.238.228:14173</location>
 			<title>TV Globo Brasilia (1080p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -2353,14 +2127,6 @@
 			</extension>
 		</track>
     <track>
-			<location>https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8</location>
-			<title>TVS Hollywood History (582p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>10749</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
 			<location>https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8</location>
 			<title>UMTV (1080p) [Not 24/7]</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -2391,14 +2157,6 @@
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>11048</vlc:id>
 				<vlc:option>http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36</vlc:option>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>http://178.124.179.122:8080/HistoryHD/index.m3u8</location>
-			<title>viju History (576p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>11074</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
@@ -2449,14 +2207,6 @@
 			<title>Yo! MTV CA (1080p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>11420</vlc:id>
-				<vlc:option>network-caching=1000</vlc:option>
-			</extension>
-		</track>
-    <track>
-			<location>https://tv1.mediacp.eu:3131/live/dilxbgxylive.m3u8</location>
-			<title>Zona Play TV (720p)</title>
-			<extension application="http://www.videolan.org/vlc/playlist/0">
-				<vlc:id>11531</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>

@@ -9,7 +9,7 @@ Addon Stremio para assistir canais de TV brasileiros via IPTV.
 
 ---
 
-## Canais Incluídos (301 canais)
+## Canais Incluídos (303 canais)
 
 ### Canais Abertos
 - **Globo** (Globo SP, Globo Brasília, GloboNews, Globoplay Novelas, Gloob)

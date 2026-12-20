@@ -1762,6 +1762,14 @@
 			</extension>
 		</track>
     <track>
+			<location>https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8</location>
+			<title>Rede Globo FHD (1080p)</title>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>11534</vlc:id>
+				<vlc:option>network-caching=1000</vlc:option>
+			</extension>
+		</track>
+    <track>
 			<location>https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8</location>
 			<title>RMTV (288p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
@@ -2305,10 +2313,18 @@
 			</extension>
 		</track>
     <track>
-			<location>http://170.84.165.204/Globo_HD/index.m3u8</location>
+			<location>https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8</location>
 			<title>TV Globo Sao Paulo (720p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>10339</vlc:id>
+				<vlc:option>network-caching=1000</vlc:option>
+			</extension>
+		</track>
+    <track>
+			<location>https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8</location>
+			<title>TV Globo Sao Paulo FHD (1080p)</title>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>11535</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>

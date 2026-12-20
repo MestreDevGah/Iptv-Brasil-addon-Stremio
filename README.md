@@ -1,8 +1,15 @@
 # IPTV Brasil - Addon para Stremio
+Desenvolvido por Mestre Dev GAH
 
 Addon Stremio para assistir canais de TV brasileiros via IPTV.
 
-## Canais Incluídos (432 canais)
+## 📥 Download para VLC/IPTV Players
+- [Baixar Lista M3U](https://raw.githubusercontent.com/MestreDevGah/Iptv-Brasil-addon-Stremio/main/canais_brasileiros.m3u)
+- [Baixar Lista XSPF](https://raw.githubusercontent.com/MestreDevGah/Iptv-Brasil-addon-Stremio/main/canais_brasileiros.xspf)
+
+---
+
+## Canais Incluídos (299 canais)
 
 ### Canais Abertos
 - **Globo** (Globo SP, Globo Brasília, GloboNews, Globoplay Novelas, Gloob)
@@ -103,19 +110,15 @@ Addon Stremio para assistir canais de TV brasileiros via IPTV.
 
 ### Método 2: Hospedagem Online (Para uso permanente)
 
-1. Hospede este addon em um serviço como:
-   - **Render.com** (gratuito)
-   - **Railway.app** (gratuito)
-   - **Fly.io** (gratuito)
-   - **Heroku** (pago)
-   - **VPS próprio**
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/MestreDevGah/Iptv-Brasil-addon-Stremio)
 
-2. Exemplo de deploy no Render:
-   - Conecte seu repositório GitHub
-   - Build Command: `npm install` (ou deixe vazio pois não há dependências)
-   - Start Command: `node index.js`
-   - O Render dará uma URL como `https://seu-addon.onrender.com`
-   - Use `https://seu-addon.onrender.com/manifest.json` no Stremio
+Basta clicar no botão acima para hospedar o seu próprio addon gratuitamente na Render com um clique!
+
+Ou faça manualmente:
+1. Conecte este repositório no Render.com
+2. Build Command: `npm install`
+3. Start Command: `node index.js`
+4. Use a URL gerada (`https://seu-addon.onrender.com/manifest.json`) no Stremio.
 
 ### Método 3: Usando o arquivo XSPF diretamente
 
@@ -190,4 +193,4 @@ Pull requests são bem-vindos! Para adicionar canais:
 
 ---
 
-**Desenvolvido por Presságio** | Baseado na playlist original do repositório iptv-bot GitHub
+**Desenvolvido por Mestre Dev GAH** | Baseado na playlist original do repositório iptv-bot GitHub

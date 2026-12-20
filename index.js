@@ -145,7 +145,11 @@ const manifest = {
             "type": "tv",
             "id": "iptv-brasil",
             "name": "IPTV Brasil",
-            "genres": ["news", "sports", "entertainment", "movies", "kids", "documentary", "music"]
+            "genres": ["news", "sports", "entertainment", "movies", "kids", "documentary", "music"],
+            "extra": [
+                { "name": "search", "isRequired": false },
+                { "name": "genre", "isRequired": false }
+            ]
         }
     ],
     "idPrefixes": ["iptvbr:"],
@@ -176,9 +180,31 @@ const server = http.createServer((req, res) => {
         return;
     }
     
-    // Catalog endpoint
-    if (pathname === '/catalog/tv/iptv-brasil.json') {
-        const metas = channels.map(ch => ({
+    // Catalog endpoint (supports search & genre filter)
+    if (pathname.startsWith('/catalog/tv/iptv-brasil')) {
+        let searchQuery = parsedUrl.query && parsedUrl.query.search ? parsedUrl.query.search.toLowerCase() : '';
+        let genreQuery = parsedUrl.query && parsedUrl.query.genre ? parsedUrl.query.genre : '';
+
+        // Handle path parameters like /catalog/tv/iptv-brasil/search=query.json or /catalog/tv/iptv-brasil/genre=sports.json
+        const searchMatch = pathname.match(/\/search=([^/]+)\.json$/);
+        if (searchMatch) {
+            searchQuery = decodeURIComponent(searchMatch[1]).toLowerCase();
+        }
+
+        const genreMatch = pathname.match(/\/genre=([^/]+)\.json$/);
+        if (genreMatch) {
+            genreQuery = decodeURIComponent(genreMatch[1]);
+        }
+
+        let filtered = channels;
+        if (searchQuery) {
+            filtered = filtered.filter(ch => ch.name.toLowerCase().includes(searchQuery));
+        }
+        if (genreQuery) {
+            filtered = filtered.filter(ch => ch.genre === genreQuery);
+        }
+
+        const metas = filtered.map(ch => ({
             id: ch.id,
             type: 'tv',
             name: ch.name,
@@ -188,7 +214,7 @@ const server = http.createServer((req, res) => {
             background: ch.logo,
             logo: ch.logo
         }));
-        
+
         res.writeHead(200);
         res.end(JSON.stringify({ metas }));
         return;

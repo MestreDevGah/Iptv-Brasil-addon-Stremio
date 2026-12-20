@@ -2411,8 +2411,8 @@
 			</extension>
 		</track>
     <track>
-			<location>https://cdnbarinas.tvzamora.com/warner/index.m3u8</location>
-			<title>Warner Channel (1080p)</title>
+			<location>http://45.185.11.126:8000/play/a0am/index.m3u8</location>
+			<title>Warner Channel Brasil (1080p)</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>11220</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
@@ -2461,18 +2461,34 @@
 			</extension>
 		</track>
     <track>
-			<location>https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/Caze_TV.m3u8</location>
-			<title>CazéTV (1080p)</title>
+			<location>https://ythls.armelin.one/channel/UCZiYbVptd3PVPf4f6eR6UaQ.m3u8</location>
+			<title>CazéTV 1</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>11532</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>
     <track>
-			<location>https://iptv-org.github.io/channels/br/geTV.m3u8</location>
-			<title>GeTV (720p)</title>
+			<location>https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/Caze_TV.m3u8</location>
+			<title>CazéTV 2</title>
 			<extension application="http://www.videolan.org/vlc/playlist/0">
 				<vlc:id>11533</vlc:id>
+				<vlc:option>network-caching=1000</vlc:option>
+			</extension>
+		</track>
+    <track>
+			<location>https://cr7v.short.gy/ManoTV/CazeTV/video.m3u8</location>
+			<title>CazéTV 3</title>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>11534</vlc:id>
+				<vlc:option>network-caching=1000</vlc:option>
+			</extension>
+		</track>
+    <track>
+			<location>https://iptv-org.github.io/channels/br/geTV.m3u8</location>
+			<title>GeTV</title>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>11535</vlc:id>
 				<vlc:option>network-caching=1000</vlc:option>
 			</extension>
 		</track>

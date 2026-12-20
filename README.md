@@ -9,7 +9,7 @@ Addon Stremio para assistir canais de TV brasileiros via IPTV.
 
 ---
 
-## Canais Incluídos (303 canais)
+## Canais Incluídos (305 canais)
 
 ### Canais Abertos
 - **Globo** (Globo SP, Globo Brasília, GloboNews, Globoplay Novelas, Gloob)
@@ -135,7 +135,7 @@ stremio-iptv-brasil/
 ├── index.js              # Servidor do addon (sem dependências externas)
 ├── manifest.json         # Manifesto do addon Stremio
 ├── package.json          # Configuração do npm
-├── canais_brasileiros.xspf  # Playlist com 432 canais brasileiros
+├── canais_brasileiros.xspf  # Playlist com 305 canais brasileiros
 └── README.md             # Este arquivo
 ```
 

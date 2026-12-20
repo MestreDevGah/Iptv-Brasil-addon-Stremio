@@ -1,20 +1,28 @@
 {
-  "id": "com.pressagio.iptvbrasil",
+  "id": "com.mestredevgah.iptvbrasil",
   "version": "1.0.0",
   "name": "IPTV Brasil - Mestre Dev GAH",
-  "description": "Addon Stremio com canais de TV brasileiros, por Mestre Dev GAH.",
-  "logo": "https://raw.githubusercontent.com/pressagio/iptv-brasil/main/logo.png",
-  "background": "https://raw.githubusercontent.com/pressagio/iptv-brasil/main/background.png",
-  "resources": ["catalog", "stream"],
+  "description": "Addon Stremio com canais de TV brasileiros, organizado por Mestre Dev GAH.",
+  "resources": ["catalog", "stream", "meta"],
   "types": ["tv"],
   "catalogs": [
     {
       "type": "tv",
       "id": "iptv-brasil",
       "name": "IPTV Brasil",
-      "genres": ["news", "sports", "entertainment", "movies", "kids", "documentary", "music"]
+      "genres": ["news", "sports", "entertainment", "movies", "kids", "documentary", "music"],
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "genre",
+          "isRequired": false
+        }
+      ]
     }
   ],
   "idPrefixes": ["iptvbr:"],
-  "contactEmail": "pressagio@example.com"
+  "contactEmail": "mestredevgah@example.com"
 }

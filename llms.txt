@@ -1,0 +1,29 @@
+# IPTV Brasil - Stremio Addon
+
+Addon para o Stremio que fornece uma lista selecionada de canais de IPTV brasileiros. O projeto é um servidor Node.js leve, sem dependências externas, que serve um manifesto do Stremio e catálogos de canais baseados em arquivos XSPF e M3U.
+
+## Contexto do Projeto
+- **Nome:** stremio-iptv-brasil
+- **Autor:** Mestre Dev GAH
+- **Tecnologias:** Node.js (nativo, sem frameworks como Express), Python (para scripts de manutenção).
+- **Funcionalidade:** Serve canais de TV brasileiros filtrados (atualmente 85 canais) via protocolo Stremio Addon SDK (JSON sobre HTTP).
+
+## Arquivos Principais
+- `index.js`: Servidor principal. Implementa as rotas `/manifest.json`, `/catalog/tv/iptv-brasil.json`, `/meta/tv/:id.json` e `/stream/tv/:id.json`. Realiza o parse dinâmico do arquivo `canais_brasileiros.xspf`.
+- `manifest.json`: Define as capacidades do addon, como os recursos (catalog, stream, meta) e os tipos de conteúdo (tv).
+- `canais_brasileiros.xspf`: Fonte principal de dados para o addon. Contém os nomes, localizações (URLs) e IDs dos canais.
+- `canais_brasileiros.m3u`: Versão M3U da lista de canais para compatibilidade com outros players.
+- `filtrar_nao_brasileiros.py`: Script Python para manter apenas canais brasileiros ou lusófonos nas listas.
+
+## Especificações Técnicas
+- **Servidor:** Porta padrão 7000.
+- **Protocolo Stremio:** Segue a API v3 do Stremio Addon.
+- **Parsing:** O `index.js` usa Regex para extrair dados do XSPF, lidando com namespaces XML.
+
+## Como Executar
+1. Instalar Node.js.
+2. Executar `npm start` ou `node index.js`.
+3. Adicionar `http://localhost:7000/manifest.json` no Stremio.
+
+## Repositório
+[GitHub - MestreDevGah/Iptv-Brasil-addon-Stremio](https://github.com/MestreDevGah/Iptv-Brasil-addon-Stremio)
